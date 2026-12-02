@@ -6956,6 +6956,16 @@
    "t": "2026-12-02T09:30:00.006225-05:00",
    "equity": 23.6,
    "cash": 23.6
+  },
+  {
+   "t": "2026-12-02T09:31:31.202232-05:00",
+   "equity": 23.6,
+   "cash": 23.6
+  },
+  {
+   "t": "2026-12-02T09:33:01.215391-05:00",
+   "equity": 23.6,
+   "cash": 23.6
   }
  ],
  "daily": {
@@ -7028,7 +7038,7 @@
  },
  "next_id": 6,
  "status": {
-  "last_tick": "2026-12-02T09:30:00.006225-05:00",
+  "last_tick": "2026-12-02T09:33:01.215391-05:00",
   "market_open": true,
   "signals": [
    {
@@ -7070,11 +7080,11 @@
   ],
   "last_data_update": "2026-11-03T10:19:15.336913-05:00",
   "entry_block": null,
-  "last_loop_wall": "2026-12-02T09:30:00.006225-05:00",
-  "last_loop_mono": 7556.175659301,
+  "last_loop_wall": "2026-12-02T09:33:01.215391-05:00",
+  "last_loop_mono": 7737.384824494,
   "pid": 2265,
   "quote_retry_n": 0,
-  "last_requested_sleep": 285.528345,
+  "last_requested_sleep": 90,
   "proc_id": "e2aaa558ea7b"
  },
  "data_label": "Quotes delayed ~15 min (Yahoo Finance via yfinance)",
