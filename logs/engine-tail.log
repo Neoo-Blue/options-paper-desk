@@ -1,6 +1,3 @@
-2026-12-03 11:50:52 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-03 11:50:53 EST INFO runner: pushed state 2026-12-03 11:50 ET: cash $23.60, open 0
-2026-12-03 11:52:23 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
 2026-12-03 11:53:53 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
 2026-12-03 11:53:55 EST INFO runner: pushed state 2026-12-03 11:53 ET: cash $23.60, open 0
 2026-12-03 11:55:25 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
@@ -1498,3 +1495,6 @@
 2026-12-09 12:13:28 EST INFO runner: pushed state 2026-12-09 12:13 ET: cash $23.60, open 0
 2026-12-09 12:14:58 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
 2026-12-09 12:16:28 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
+2026-12-09 12:16:29 EST INFO runner: pushed state 2026-12-09 12:16 ET: cash $23.60, open 0
+2026-12-09 12:17:45 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
+2026-12-09 12:17:45 EST INFO runner exit: cash $23.60, positions 0
