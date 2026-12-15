@@ -15702,7 +15702,7 @@
  },
  "next_id": 6,
  "status": {
-  "last_tick": "2026-12-15T09:02:27.180930-05:00",
+  "last_tick": "2026-12-15T09:07:28.737569-05:00",
   "market_open": false,
   "signals": [
    {
@@ -15744,8 +15744,8 @@
   ],
   "last_data_update": "2026-11-03T10:19:15.336913-05:00",
   "entry_block": null,
-  "last_loop_wall": "2026-12-15T09:02:27.180930-05:00",
-  "last_loop_mono": 9686.457209504,
+  "last_loop_wall": "2026-12-15T09:07:28.737569-05:00",
+  "last_loop_mono": 9988.013848167,
   "pid": 2461,
   "quote_retry_n": 0,
   "last_requested_sleep": 300,
