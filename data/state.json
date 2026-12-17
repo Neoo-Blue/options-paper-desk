@@ -18601,6 +18601,11 @@
    "t": "2026-12-17T15:57:12.832968-05:00",
    "equity": 23.6,
    "cash": 23.6
+  },
+  {
+   "t": "2026-12-17T15:58:44.394924-05:00",
+   "equity": 23.6,
+   "cash": 23.6
   }
  ],
  "daily": {
@@ -18709,8 +18714,8 @@
  },
  "next_id": 6,
  "status": {
-  "last_tick": "2026-12-17T15:57:12.832968-05:00",
-  "market_open": true,
+  "last_tick": "2026-12-17T16:00:14.424220-05:00",
+  "market_open": false,
   "signals": [
    {
     "ticker": "IWM",
@@ -18751,8 +18756,8 @@
   ],
   "last_data_update": "2026-11-03T10:19:15.336913-05:00",
   "entry_block": null,
-  "last_loop_wall": "2026-12-17T15:57:12.832968-05:00",
-  "last_loop_mono": 7277.423829972,
+  "last_loop_wall": "2026-12-17T16:00:14.424220-05:00",
+  "last_loop_mono": 7459.015082745,
   "pid": 2200,
   "quote_retry_n": 0,
   "last_requested_sleep": 90,
