@@ -18606,6 +18606,21 @@
    "t": "2026-12-17T15:58:44.394924-05:00",
    "equity": 23.6,
    "cash": 23.6
+  },
+  {
+   "t": "2026-12-18T13:48:08.199491-05:00",
+   "equity": 23.6,
+   "cash": 23.6
+  },
+  {
+   "t": "2026-12-18T13:49:38.230293-05:00",
+   "equity": 23.6,
+   "cash": 23.6
+  },
+  {
+   "t": "2026-12-18T13:51:08.262324-05:00",
+   "equity": 23.6,
+   "cash": 23.6
   }
  ],
  "daily": {
@@ -18696,10 +18711,14 @@
   "2026-12-17": {
    "sod_equity": 23.6,
    "last_equity": 23.6
+  },
+  "2026-12-18": {
+   "sod_equity": 23.6,
+   "last_equity": 23.6
   }
  },
  "day": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "sod_equity": 23.6,
   "daily_cap_hit": false,
   "entries": 0
@@ -18714,8 +18733,8 @@
  },
  "next_id": 6,
  "status": {
-  "last_tick": "2026-12-17T19:50:23.723482-05:00",
-  "market_open": false,
+  "last_tick": "2026-12-18T13:51:08.262324-05:00",
+  "market_open": true,
   "signals": [
    {
     "ticker": "IWM",
@@ -18755,13 +18774,13 @@
    }
   ],
   "last_data_update": "2026-11-03T10:19:15.336913-05:00",
-  "entry_block": null,
-  "last_loop_wall": "2026-12-17T19:50:23.723482-05:00",
-  "last_loop_mono": 77.646769028,
-  "pid": 2354,
+  "entry_block": "full stop active",
+  "last_loop_wall": "2026-12-18T13:51:08.262324-05:00",
+  "last_loop_mono": 219.569993416,
+  "pid": 2182,
   "quote_retry_n": 0,
-  "last_requested_sleep": 300,
-  "proc_id": "515b6fee6519"
+  "last_requested_sleep": 90,
+  "proc_id": "5f2ef4499483"
  },
  "data_label": "Quotes delayed ~15 min (Yahoo Finance via yfinance)",
  "missed_checks": [
@@ -19111,6 +19130,15 @@
    "end": "2026-12-17T13:57:36.599896-05:00",
    "seconds": 61631,
    "market_seconds": 16057,
+   "expected_s": 300,
+   "monotonic_s": null,
+   "open_positions": []
+  },
+  {
+   "start": "2026-12-17T19:50:23.723482-05:00",
+   "end": "2026-12-18T13:48:08.199491-05:00",
+   "seconds": 64664,
+   "market_seconds": 15488,
    "expected_s": 300,
    "monotonic_s": null,
    "open_positions": []
