@@ -1,17 +1,3 @@
-2026-12-11 10:19:57 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:21:27 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:21:28 EST INFO runner: pushed state 2026-12-11 10:21 ET: cash $23.60, open 0
-2026-12-11 10:22:58 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:24:28 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:24:30 EST INFO runner: pushed state 2026-12-11 10:24 ET: cash $23.60, open 0
-2026-12-11 10:26:00 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:27:30 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:27:31 EST INFO runner: pushed state 2026-12-11 10:27 ET: cash $23.60, open 0
-2026-12-11 10:29:01 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:30:31 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:30:33 EST INFO runner: pushed state 2026-12-11 10:30 ET: cash $23.60, open 0
-2026-12-11 10:32:03 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
-2026-12-11 10:33:33 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
 2026-12-11 10:33:34 EST INFO runner: pushed state 2026-12-11 10:33 ET: cash $23.60, open 0
 2026-12-11 10:35:04 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
 2026-12-11 10:36:34 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
@@ -1498,3 +1484,17 @@
 2026-12-18 14:54:44 EST INFO runner: pushed state 2026-12-18 14:54 ET: cash $23.60, open 0
 2026-12-18 14:56:14 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
 2026-12-18 14:57:44 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
+2026-12-18 14:57:44 EST WARNING runner: push rejected (attempt 1): fatal: unable to access 'https://github.com/Neoo-Blue/options-paper-desk/': Failed to connect to github.com port 443 after 38 ms: Could not connect to server
+2026-12-18 14:57:44 EST ERROR loop hook failed
+Traceback (most recent call last):
+  File "/home/runner/work/options-paper-desk/options-paper-desk/engine.py", line 537, in run_loop
+    on_iter(eng, datetime.now(ET))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/options-paper-desk/options-paper-desk/ci_runner.py", line 138, in publish
+    git("fetch", "--quiet", "origin", "main", check=True)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/options-paper-desk/options-paper-desk/ci_runner.py", line 39, in git
+    raise RuntimeError(f"git {' '.join(args)} failed: {r.stderr.strip()[:500]}")
+RuntimeError: git fetch --quiet origin main failed: fatal: unable to access 'https://github.com/Neoo-Blue/options-paper-desk/': Failed to connect to github.com port 443 after 26 ms: Could not connect to server
+2026-12-18 14:59:14 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
+2026-12-18 15:00:44 EST INFO tick equity $23.60 cash $23.60 open=0 [Quotes delayed ~15 min (Yahoo Finance via yfinance)]
