@@ -19287,8 +19287,8 @@
  },
  "next_id": 6,
  "status": {
-  "last_tick": "2026-12-22T15:58:48.983147-05:00",
-  "market_open": true,
+  "last_tick": "2026-12-22T16:05:20.185783-05:00",
+  "market_open": false,
   "signals": [
    {
     "ticker": "IWM",
@@ -19329,11 +19329,11 @@
   ],
   "last_data_update": "2026-11-03T10:19:15.336913-05:00",
   "entry_block": null,
-  "last_loop_wall": "2026-12-22T15:58:48.983147-05:00",
-  "last_loop_mono": 2247.331909141,
+  "last_loop_wall": "2026-12-22T16:05:20.185783-05:00",
+  "last_loop_mono": 2638.534544421,
   "pid": 2355,
   "quote_retry_n": 0,
-  "last_requested_sleep": 90,
+  "last_requested_sleep": 300,
   "proc_id": "c7ee45bfc34b"
  },
  "data_label": "Quotes delayed ~15 min (Yahoo Finance via yfinance)",
