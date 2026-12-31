@@ -19580,7 +19580,7 @@
  },
  "next_id": 6,
  "status": {
-  "last_tick": "2026-12-30T17:44:26.737192-05:00",
+  "last_tick": "2026-12-30T20:47:16.663858-05:00",
   "market_open": false,
   "signals": [
    {
@@ -19622,12 +19622,12 @@
   ],
   "last_data_update": "2026-11-03T10:19:15.336913-05:00",
   "entry_block": null,
-  "last_loop_wall": "2026-12-30T17:44:26.737192-05:00",
-  "last_loop_mono": 44.984253314,
-  "pid": 2400,
+  "last_loop_wall": "2026-12-30T20:47:16.663858-05:00",
+  "last_loop_mono": 50.280620025,
+  "pid": 2409,
   "quote_retry_n": 0,
   "last_requested_sleep": 300,
-  "proc_id": "6a70bab48960"
+  "proc_id": "bf88bc175b69"
  },
  "data_label": "Quotes delayed ~15 min (Yahoo Finance via yfinance)",
  "missed_checks": [
